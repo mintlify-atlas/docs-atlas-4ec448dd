@@ -1,0 +1,137 @@
+{
+  "projectType": "saas",
+  "projectName": "Fynt",
+  "projectDescription": "Self-hostable workflow automation platform with visual node editor, AI integrations, and real-time execution monitoring",
+  "theme": "aspen",
+  "primaryColor": "#6366f1",
+  "lightColor": "#818cf8",
+  "darkColor": "#4f46e5",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "architecture"
+            ]
+          },
+          {
+            "group": "Deployment",
+            "pages": [
+              "deployment/docker",
+              "deployment/manual",
+              "deployment/environment-variables",
+              "deployment/runtime-modes"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/workflows",
+              "concepts/nodes",
+              "concepts/triggers",
+              "concepts/executions"
+            ]
+          },
+          {
+            "group": "Node Library",
+            "pages": [
+              "nodes/overview",
+              "nodes/triggers",
+              "nodes/ai",
+              "nodes/integrations",
+              "nodes/logic",
+              "nodes/utilities"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/openai",
+              "integrations/anthropic",
+              "integrations/gemini",
+              "integrations/github",
+              "integrations/notion",
+              "integrations/slack",
+              "integrations/discord"
+            ]
+          },
+          {
+            "group": "Security",
+            "pages": [
+              "security/credentials",
+              "security/encryption",
+              "security/ssrf-protection"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/monorepo",
+              "development/database",
+              "development/contributing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          },
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api/workflows",
+              "api/executions",
+              "api/credentials",
+              "api/webhooks",
+              "api/websockets"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Visual workflow builder with drag-and-drop node editor",
+    "AI integrations (OpenAI, Anthropic, Gemini)",
+    "Real-time execution monitoring via WebSockets",
+    "Encrypted credential storage with AES-256-GCM",
+    "Webhook and cron triggers",
+    "Multi-step conditional automations",
+    "Self-hostable with Docker or manual deployment",
+    "Distributed job queue with BullMQ and Redis"
+  ],
+  "publicApiSurface": [
+    "tRPC API - workflow.create",
+    "tRPC API - workflow.update",
+    "tRPC API - workflow.delete",
+    "tRPC API - workflow.list",
+    "tRPC API - workflow.getById",
+    "tRPC API - execution.execute",
+    "tRPC API - execution.getHistory",
+    "tRPC API - execution.getById",
+    "tRPC API - credentials.create",
+    "tRPC API - credentials.update",
+    "tRPC API - credentials.delete",
+    "tRPC API - credentials.list",
+    "REST API - POST /api/webhooks/{workflowId}/{nodeId}",
+    "REST API - GET /api/executions/{runId}/stream",
+    "REST API - GET /api/executions/{runId}/ws-token",
+    "WebSocket - ws://localhost:3101 (execution streaming)",
+    "Node Types - manualTrigger, webhookTrigger, cronTrigger",
+    "Node Types - openaiNode, anthropicNode, geminiNode",
+    "Node Types - githubNode, notionNode, slackNode, discordNode",
+    "Node Types - httpTrigger, conditionNode, filterNode, transformNode"
+  ]
+}
